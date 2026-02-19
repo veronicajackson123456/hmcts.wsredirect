@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://www.gov.uk/", "permanent": true }
+  ]
+}
